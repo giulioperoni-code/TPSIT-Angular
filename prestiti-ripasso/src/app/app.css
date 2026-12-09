@@ -1,0 +1,34 @@
+/* Stili del solo componente radice.
+   Angular li applica a questo componente e non al resto dell'applicazione.
+   Il selettore :host indica l'elemento del componente stesso, cioè <app-root>
+   così come compare in src/index.html. */
+
+:host {
+  display: block;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.intestazione {
+  border-bottom: 2px solid #1e3a5f;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.intestazione h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: #1e3a5f;
+}
+
+.sottotitolo {
+  margin: 0.25rem 0 0;
+  color: #5a6b7d;
+  font-size: 0.95rem;
+}
+
+.contenuto > p {
+  margin: 0 0 1.5rem;
+  color: #33414f;
+}
