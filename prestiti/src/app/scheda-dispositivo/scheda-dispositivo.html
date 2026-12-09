@@ -1,17 +1,28 @@
 <article class="scheda"
-    [attr.data-inventario]="mioDispositivo.inventario"
-    [attr.aria-label]="'Dispositivo ' + mioDispositivo.inventario"
-    [class.disponibile]="mioDispositivo.stato == 'disponibile'"
-    [class.in-prestito]="mioDispositivo.stato == 'in prestito'"
-    [class.manutenzione]="mioDispositivo.stato == 'manutenzione'"
+    [attr.data-inventario]="dispositivo.inventario"
+    [attr.aria-label]="'Dispositivo ' + dispositivo.inventario"
+    [class.disponibile]="dispositivo.stato == 'disponibile'"
+    [class.in-prestito]="dispositivo.stato == 'in prestito'"
+    [class.manutenzione]="dispositivo.stato == 'manutenzione'"
     >
-    <h2>{{ mioDispositivo.marca }} - {{ mioDispositivo.modello }}</h2>
-    <p>Inventario: {{ mioDispositivo.inventario }}</p>
-    <p>Stato: {{ mioDispositivo.stato }}</p>
+    
+    <p class="inventario">{{ dispositivo.inventario }}</p>
+    <h2>{{ dispositivo.marca }} {{ dispositivo.modello }}</h2>
+    <p class="dettagli">{{ dispositivo.tipo }} - anno {{ dispositivo.anno }}</p>
+    <p class="stato">Stato: {{ dispositivo.stato }}</p>
 
     <div class="barra-contenitore" title="Vita già trascorsa">
-        <div class="barra" [style.width.%]="lunghezzaBarraVita()"></div>
+        <div class="barra" [style.width.%]="percentualeVita()"></div>
     </div>
 
-    <button [disabled]="mioDispositivo.stato != 'disponibile'">Richiedi in prestito</button>
+    <label class="campo">
+        Richiedente
+        <input type="text"
+        placeholder="Nome e cognome">
+    </label>
+
+
+    <button class="comando" [disabled]="dispositivo.stato !== 'disponibile'">
+        Richiedi in prestito
+    </button>
 </article>

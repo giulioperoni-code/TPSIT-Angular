@@ -1,5 +1,7 @@
-/* Stili del solo componente radice: intestazione e scheda del dispositivo.
-   Il selettore :host indica l'elemento <app-root> che contiene il componente. */
+/* Stili del solo componente radice.
+   Angular li applica a questo componente e non al resto dell'applicazione.
+   Il selettore :host indica l'elemento del componente stesso, cioè <app-root>
+   così come compare in src/index.html. */
 
 :host {
   display: block;
@@ -29,37 +31,4 @@
 .contenuto > p {
   margin: 0 0 1.5rem;
   color: #33414f;
-}
-
-.scheda {
-  background-color: #ffffff;
-  border: 1px solid #d6dde4;
-  border-radius: 8px;
-  padding: 1.25rem;
-  max-width: 26rem;
-}
-
-.scheda h2 {
-  margin: 0.25rem 0 0.75rem;
-  font-size: 1.2rem;
-  color: #1e3a5f;
-}
-
-.inventario {
-  margin: 0;
-  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
-  font-size: 0.85rem;
-  letter-spacing: 0.05em;
-  color: #5a6b7d;
-}
-
-.dettagli {
-  margin: 0 0 0.5rem;
-  color: #33414f;
-}
-
-.stato {
-  margin: 0;
-  font-weight: 600;
-  color: #1b6b4a;
 }

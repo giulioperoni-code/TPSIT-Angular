@@ -14,4 +14,16 @@
     <div class="barra-contenitore" title="Vita già trascorsa">
         <div class="barra" [style.width.%]="percentualeVita()"></div>
     </div>
+
+    <label class="campo">
+        Richiedente
+        <input type="text"
+        placeholder="Nome e cognome"
+        oninput="">
+    </label>
+
+
+    <button class="comando" [disabled]="dispositivo.stato !== 'disponibile'">
+        Richiedi in prestito
+    </button>
 </article>
